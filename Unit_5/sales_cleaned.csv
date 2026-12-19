@@ -1,0 +1,16 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price,Total_Sales,Discount,Net_Sales
+1001,2026-01-05,North,Electronics,Laptop,5.0,55000.0,275000.0,0.1,247500.0
+1002,2026-01-12,South,Furniture,Chair,12.0,3500.0,42000.0,0.0,42000.0
+1003,2026-02-03,East,Electronics,Phone,20.0,22000.0,440000.0,0.05,418000.0
+1004,2026-02-18,West,Clothing,Jacket,10.0,4500.0,45000.0,0.0,45000.0
+1005,2026-03-07,North,Furniture,Desk,4.0,12000.0,48000.0,0.0,48000.0
+1006,2026-03-21,North,Clothing,Jeans,25.0,9500.0,237500.0,0.0,237500.0
+1007,2026-04-02,South,Electronics,Tablet,8.0,30000.0,240000.0,0.08,220800.0
+1008,2026-04-15,East,Electronics,Shirt,30.0,1200.0,36000.0,0.0,36000.0
+1009,2026-05-09,West,Furniture,Sofa,3.0,28000.0,84000.0,0.0,84000.0
+1010,2026-05-23,North,Electronics,Monitor,10.0,11000.0,110000.0,0.0,110000.0
+1011,2026-06-11,South,Clothing,Shoes,18.0,2500.0,45000.0,0.0,45000.0
+1012,2026-06-25,North,Furniture,Shelf,7.0,3200.0,22400.0,0.0,22400.0
+1013,2026-07-04,East,Electronics,Camera,10.0,9500.0,95000.0,0.0,95000.0
+1014,2026-07-19,West,Clothing,Dress,22.0,2800.0,61600.0,0.0,61600.0
+1015,2026-08-08,North,Furniture,Table,6.0,9500.0,57000.0,0.0,57000.0

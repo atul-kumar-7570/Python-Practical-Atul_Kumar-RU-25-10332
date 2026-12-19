@@ -1,0 +1,66 @@
+{
+    "summary": {
+        "count": 7,
+        "mean": 81.14,
+        "min": 64.0,
+        "max": 95.0,
+        "per_branch": {
+            "CSE": 3,
+            "ECE": 2,
+            "Mechanical": 1,
+            "Civil": 1
+        }
+    },
+    "threshold": 60,
+    "records": [
+        {
+            "ID": 1,
+            "Name": "Aarav Mehta",
+            "Branch": "CSE",
+            "Score": 88.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Diya Patel",
+            "Branch": "ECE",
+            "Score": 72.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 4,
+            "Name": "Ishita Rao",
+            "Branch": "Mechanical",
+            "Score": 64.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 5,
+            "Name": "Rohan Das",
+            "Branch": "ECE",
+            "Score": 91.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 8,
+            "Name": "Anjali Gupta",
+            "Branch": "CSE",
+            "Score": 76.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 9,
+            "Name": "Manav Shah",
+            "Branch": "Civil",
+            "Score": 82.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 11,
+            "Name": "Arjun Reddy",
+            "Branch": "CSE",
+            "Score": 95.0,
+            "Status": "Pass"
+        }
+    ]
+}
